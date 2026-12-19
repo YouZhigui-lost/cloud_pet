@@ -1,0 +1,21 @@
+{
+  "name": "萌界 Mengora",
+  "appid": "__UNI__MENGORA",
+  "description": "云养宠物小世界（框架阶段）",
+  "versionName": "0.1.0",
+  "versionCode": "100",
+  "uni-app": {
+    "scripts": {}
+  },
+  "h5": {
+    "title": "萌界 Mengora",
+    "template": "index.html",
+    "router": {
+      "mode": "hash",
+      "base": "./"
+    },
+    "devServer": {
+      "port": 5173
+    }
+  }
+}

@@ -1,0 +1,5 @@
+# 误报豁免：每行填一项，可为
+#   1) 依赖名，如 some-payment-sdk
+#   2) 文件路径，如 backend/app/content/legacy.json
+#   3) 文件路径:关键词，如 backend/app/content/legacy.json:收益
+# 默认留空：框架阶段不应有任何命中

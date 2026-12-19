@@ -1,0 +1,34 @@
+# EditorConfig：编辑器基础约定，见 https://editorconfig.org
+root = true
+
+[*]
+charset = utf-8
+end_of_line = lf
+insert_final_newline = true
+trim_trailing_whitespace = true
+indent_style = space
+indent_size = 2
+
+# Python
+[*.py]
+indent_size = 4
+
+# 前端：Vue / TS / JS / JSON / SCSS / HTML
+[*.{vue,ts,js,json,scss,css,html,yml,yaml}]
+indent_size = 2
+
+# Markdown：保留行尾空格（换行语义）
+[*.md]
+trim_trailing_whitespace = false
+
+# Shell 脚本固定 LF
+[*.sh]
+end_of_line = lf
+
+# Windows 批处理固定 CRLF
+[*.{bat,cmd}]
+end_of_line = crlf
+
+# Makefile 用 Tab
+[Makefile]
+indent_style = tab

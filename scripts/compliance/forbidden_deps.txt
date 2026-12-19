@@ -1,0 +1,12 @@
+# 支付类依赖黑名单（每行一个，小写子串匹配）
+# 变更需经产品与法务确认
+alipay
+wechatpay
+wxpay
+tenpay
+stripe
+paypal
+uni-pay
+unipay
+braintree
+payment

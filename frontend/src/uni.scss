@@ -1,0 +1,22 @@
+/* uni-app 内置样式变量入口：会自动注入每个 SFC 的 SCSS 块。 */
+$uni-color-primary: #e86a33;
+$uni-color-success: #4caf7d;
+$uni-color-warning: #f2a93b;
+$uni-color-error: #d9534f;
+$uni-text-color: #3b2c25;
+$uni-bg-color: #fff7ed;
+$uni-border-radius-base: 12rpx;
+
+/* SFC 中直接使用的设计变量，与 styles/variables.scss 保持一致。 */
+$color-primary: #e86a33;
+$color-primary-soft: #fff1e6;
+$color-text: #3b2c25;
+$color-muted: #8b6f60;
+$color-danger: #d9534f;
+$font-sm: 24rpx;
+$font-md: 30rpx;
+$font-lg: 40rpx;
+$radius-md: 16rpx;
+$radius-lg: 28rpx;
+$space-md: 24rpx;
+$space-lg: 40rpx;

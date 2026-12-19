@@ -1,0 +1,6 @@
+# 开发依赖（测试与代码规范）
+# 安装：.venv/Scripts/python -m pip install -r requirements-dev.txt -i https://pypi.org/simple
+-r requirements.txt
+pytest>=8.3,<10
+httpx>=0.27,<1
+ruff>=0.8,<1
